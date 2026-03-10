@@ -1,0 +1,11 @@
+Windows Subsystem for Linux (WSL)
+
+wsl --list -> ele lista o subsistema instalado
+wsl --list --online -> ele lista as Maquinas Virtuais online
+wsl --install -d Ubuntu-24.04 -> instala o ubuntu
+enter unix username: ubuntu
+enter password: ubuntu
+
+ubuntu@JAB0626138W10-1: sudo apt-get update -> ele atualiza para versão recente
+ubuntu@JAB0626138W10-1: sudo apt-get upgrade -y -> ele atualiza para o hardware recente
+ubuntu@JAB0626138W10-1: ip a -> verifica o ip da maquina virtual
